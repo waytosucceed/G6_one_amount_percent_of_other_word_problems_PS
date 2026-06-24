@@ -1,0 +1,178 @@
+{
+  "heading": "G6_One amount as percent of other word problems",
+  "topics": [
+    {
+        "heading": "One amount as percent of other word problems",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Emma read 20 pages out of a 50-page book. What percentage of the book has she read?"],
+    "options": [
+      { "text": "30%" },
+      { "text": "35%" },
+      { "text": "40%" },
+      { "text": "45%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["A shopkeeper sold 60 apples out of 240 in a day. What percent of the apples were sold?"],
+    "options": [
+      { "text": "20%" },
+      { "text": "25%" },
+      { "text": "30%" },
+      { "text": "35%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["David’s salary this year is $150, while last year it was $75. His current salary is what percent of last year’s?"],
+    "options": [
+      { "text": "150%" },
+      { "text": "175%" },
+      { "text": "200%" },
+      { "text": "225%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["A bottle has 0.5 litres of water. If the bottle’s total capacity is 2 litres, what percent of the bottle is filled?"],
+    "options": [
+      { "text": "20%" },
+      { "text": "25%" },
+      { "text": "30%" },
+      { "text": "40%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Sarah saved $1.20 out of her $4 allowance. What percent of her allowance did she save?"],
+    "options": [
+      { "text": "28%" },
+      { "text": "30%" },
+      { "text": "32%" },
+      { "text": "35%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Jack scored 2.5 marks out of 1 in a bonus quiz. What percent did he score relative to the base mark?"],
+    "options": [
+      { "text": "150%" },
+      { "text": "200%" },
+      { "text": "225%" },
+      { "text": "250%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["A car travelled 500 m out of a 2 km journey. What percent of the journey was completed?"],
+    "options": [
+      { "text": "25%" },
+      { "text": "20%" },
+      { "text": "30%" },
+      { "text": "35%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["A chocolate bar weighs 250 g. If a full pack weighs 5 kg, what percent of the pack is one bar?"],
+    "options": [
+      { "text": "4%" },
+      { "text": "7%" },
+      { "text": "6%" },
+      { "text": "5%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["A family drank 750 ml of juice from a 3-litre bottle. What percent of the juice was consumed?"],
+    "options": [
+      { "text": "30%" },
+      { "text": "35%" },
+      { "text": "20%" },
+      { "text": "25%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["A pencil measures 4 cm, while a ruler is 2 m long. The pencil is what percent of the ruler’s length?"],
+    "options": [
+      { "text": "2%" },
+      { "text": "20%" },
+      { "text": "5%" },
+      { "text": "50%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["A rope measures 60 cm, while another rope is 3 m long. The shorter rope is what percent of the longer one?"],
+    "options": [
+      { "text": "50%" },
+      { "text": "500%" },
+      { "text": "20%" },
+      { "text": "2%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["A cyclist covered 250 m of a 5 km race. What percent of the race did he complete?"],
+    "options": [
+      { "text": "5%" },
+      { "text": "50%" },
+      { "text": "6%" },
+      { "text": "60%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["A man spends 40% of his salary on rent and 20% on food. If his salary is $25,000, what percent of his salary is left after rent and food?"],
+    "options": [
+      { "text": "35%" },
+      { "text": "38%" },
+      { "text": "40%" },
+      { "text": "45%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["In a factory, there are 450 workers. 120 are women, and out of the men, 90 are supervisors. What percent of the workers are male supervisors?"],
+    "options": [
+      { "text": "18%" },
+      { "text": "19%" },
+      { "text": "20%" },
+      { "text": "2%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["A fuel tank contains 0.8 litres of petrol. If the tank’s full capacity is 4 litres, what percent is filled?"],
+    "options": [
+      { "text": "15%" },
+      { "text": "18%" },
+      { "text": "2%" },
+      { "text": "20%" }
+    ],
+    "answer": 3
+  }
+]
+
+
+
+      }
+  ]
+}
